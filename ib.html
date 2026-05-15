@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IB Programme — Abbie Education</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/site.css" />
+  <script src="assets/tailwind-config.js"></script>
+</head>
+<body class="font-sans antialiased">
+
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-warm-white/95 backdrop-blur-md border-b border-parchment">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="flex items-center justify-between py-4">
+        <a href="index.html" class="flex items-center"><img src="assets/images/logoabbie.png" alt="Abbie Education" class="h-10 w-auto" /></a>
+        <div class="hidden lg:flex items-center gap-8">
+          <a href="index.html" class="text-xs font-medium text-slate uppercase tracking-widest hover:text-champagne transition-colors">Home</a>
+          <a href="about.html" class="text-xs font-medium text-slate uppercase tracking-widest hover:text-champagne transition-colors">About</a>
+          <a href="ib.html" class="text-xs font-medium text-champagne uppercase tracking-widest">IB</a>
+          <a href="cambridge.html" class="text-xs font-medium text-slate uppercase tracking-widest hover:text-champagne transition-colors">Cambridge</a>
+          <a href="career-counselling.html" class="text-xs font-medium text-slate uppercase tracking-widest hover:text-champagne transition-colors">Career</a>
+          <a href="school-consultants.html" class="text-xs font-medium text-slate uppercase tracking-widest hover:text-champagne transition-colors">Consulting</a>
+          <a href="pathways.html" class="text-xs font-medium text-slate uppercase tracking-widest hover:text-champagne transition-colors">Pathways</a>
+        </div>
+        <a href="contact.html" class="btn-primary bg-champagne text-white text-xs font-medium uppercase px-6 py-2.5 tracking-widest">Contact Us</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero-bg relative pt-44 pb-28 overflow-hidden">
+    <div class="absolute inset-0 grain opacity-25 mix-blend-overlay pointer-events-none"></div>
+    <div class="absolute inset-0 dot-grid pointer-events-none" style="mask-image:linear-gradient(to left, rgba(0,0,0,0.5) 0%, transparent 70%);-webkit-mask-image:linear-gradient(to left, rgba(0,0,0,0.5) 0%, transparent 70%);"></div>
+    <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="hero-tag flex items-center gap-3 mb-6">
+        <div class="h-px w-8 bg-champagne"></div>
+        <p class="text-champagne text-xs font-medium uppercase tracking-widest">International Baccalaureate</p>
+      </div>
+      <h1 class="hero-h1 font-serif font-light text-white leading-[1.1] mb-6 max-w-3xl" style="font-size:clamp(2.5rem,5vw,4.5rem);">
+        Comprehensive support for <em class="italic" style="color:#D9C4A0;">IB learners</em>, at every stage.
+      </h1>
+      <p class="hero-p text-base font-light leading-relaxed max-w-2xl" style="color:#9B9590;">
+        Specialised academic coaching for IBDP, IBCP, and IB MYP students — built around critical thinking, IB rubrics, and continuous feedback.
+      </p>
+    </div>
+  </section>
+
+  <!-- Programmes -->
+  <section class="py-28 bg-warm-white">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="text-center mb-16 reveal">
+        <p class="text-champagne text-xs font-medium uppercase tracking-widest mb-4">Programmes Covered</p>
+        <h2 class="font-serif text-4xl lg:text-5xl font-light text-charcoal gold-line-center">Three IB Pathways</h2>
+      </div>
+      <div class="grid lg:grid-cols-3 gap-8">
+        <div class="reveal d1 bg-ivory p-10 border border-parchment relative">
+          <p class="font-serif text-5xl font-light text-champagne/20 absolute top-6 right-6">01</p>
+          <h3 class="font-serif text-2xl font-light text-charcoal mb-3">IB Diploma Programme</h3>
+          <p class="text-xs text-champagne uppercase tracking-widest mb-6">IBDP · Grades 11–12</p>
+          <p class="text-slate text-sm font-light leading-relaxed">Full Diploma support — Higher and Standard Level subject coaching, plus the core requirements of EE, TOK, and CAS.</p>
+        </div>
+        <div class="reveal d2 bg-ivory p-10 border border-parchment relative">
+          <p class="font-serif text-5xl font-light text-champagne/20 absolute top-6 right-6">02</p>
+          <h3 class="font-serif text-2xl font-light text-charcoal mb-3">IB Career-related</h3>
+          <p class="text-xs text-champagne uppercase tracking-widest mb-6">IBCP · Career-Focused</p>
+          <p class="text-slate text-sm font-light leading-relaxed">Combining IB academic depth with career-related pathways. Support for the Reflective Project, PPS, and CP core elements.</p>
+        </div>
+        <div class="reveal d3 bg-ivory p-10 border border-parchment relative">
+          <p class="font-serif text-5xl font-light text-champagne/20 absolute top-6 right-6">03</p>
+          <h3 class="font-serif text-2xl font-light text-charcoal mb-3">IB Middle Years</h3>
+          <p class="text-xs text-champagne uppercase tracking-widest mb-6">IBMYP · Grades 6–10</p>
+          <p class="text-slate text-sm font-light leading-relaxed">MYP subject coaching with structured guidance on the Personal Project — building the foundation for IBDP success.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Coaching Services -->
+  <section class="py-28 bg-ivory">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+        <div class="reveal-left">
+          <p class="text-champagne text-xs font-medium uppercase tracking-widest mb-4">What We Offer</p>
+          <h2 class="font-serif text-4xl lg:text-5xl font-light text-charcoal leading-tight mb-2 gold-line">Six Areas of Focused Support</h2>
+          <p class="text-slate text-base font-light leading-relaxed mt-8">Our IB faculty provide structured support across the full spectrum of academic, assessment, and core requirements — aligned with official IB rubrics.</p>
+        </div>
+        <div class="reveal-right grid sm:grid-cols-2 gap-px bg-parchment">
+          <div class="bg-warm-white p-8">
+            <p class="text-champagne text-xs uppercase tracking-widest mb-2">01</p>
+            <h4 class="font-serif text-lg font-light text-charcoal mb-2">Subject Coaching</h4>
+            <p class="text-slate text-sm font-light">HL &amp; SL across all subjects.</p>
+          </div>
+          <div class="bg-warm-white p-8">
+            <p class="text-champagne text-xs uppercase tracking-widest mb-2">02</p>
+            <h4 class="font-serif text-lg font-light text-charcoal mb-2">Internal Assessments</h4>
+            <p class="text-slate text-sm font-light">Research and evaluation guidance.</p>
+          </div>
+          <div class="bg-warm-white p-8">
+            <p class="text-champagne text-xs uppercase tracking-widest mb-2">03</p>
+            <h4 class="font-serif text-lg font-light text-charcoal mb-2">Extended Essay</h4>
+            <p class="text-slate text-sm font-light">Mentoring through every phase.</p>
+          </div>
+          <div class="bg-warm-white p-8">
+            <p class="text-champagne text-xs uppercase tracking-widest mb-2">04</p>
+            <h4 class="font-serif text-lg font-light text-charcoal mb-2">Theory of Knowledge</h4>
+            <p class="text-slate text-sm font-light">Essays and presentation support.</p>
+          </div>
+          <div class="bg-warm-white p-8">
+            <p class="text-champagne text-xs uppercase tracking-widest mb-2">05</p>
+            <h4 class="font-serif text-lg font-light text-charcoal mb-2">Reflective Project</h4>
+            <p class="text-slate text-sm font-light">For IBCP candidates.</p>
+          </div>
+          <div class="bg-warm-white p-8">
+            <p class="text-champagne text-xs uppercase tracking-widest mb-2">06</p>
+            <h4 class="font-serif text-lg font-light text-charcoal mb-2">MYP Personal Project</h4>
+            <p class="text-slate text-sm font-light">Grade 10 capstone guidance.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Methodology -->
+  <section class="py-28 bg-charcoal">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="text-center mb-16 reveal">
+        <p class="text-champagne text-xs font-medium uppercase tracking-widest mb-4">Our Methodology</p>
+        <h2 class="font-serif text-4xl lg:text-5xl font-light text-white gold-line-center">Built for the IB Way of Thinking</h2>
+      </div>
+      <div class="grid lg:grid-cols-3 gap-8 mt-16">
+        <div class="reveal d1 border-l-2 border-champagne pl-8">
+          <h3 class="font-serif text-xl font-light text-white mb-3">Critical Thinking First</h3>
+          <p class="text-slate-light text-sm font-light leading-relaxed">We don't teach answers — we teach how to think through problems the way the IB rewards.</p>
+        </div>
+        <div class="reveal d2 border-l-2 border-champagne pl-8">
+          <h3 class="font-serif text-xl font-light text-white mb-3">Aligned to IB Rubrics</h3>
+          <p class="text-slate-light text-sm font-light leading-relaxed">Every assessment we set mirrors official IB criteria — so students know exactly what examiners look for.</p>
+        </div>
+        <div class="reveal d3 border-l-2 border-champagne pl-8">
+          <h3 class="font-serif text-xl font-light text-white mb-3">Continuous Feedback</h3>
+          <p class="text-slate-light text-sm font-light leading-relaxed">Regular formative checkpoints, written feedback, and one-to-one reviews — not just exams at term-end.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Additional Skills -->
+  <section class="py-28 bg-warm-white">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-16">
+        <div class="reveal-left bg-ivory p-12 border-l-2 border-champagne">
+          <h3 class="font-serif text-2xl font-light text-charcoal mb-4">Research Skills</h3>
+          <p class="text-slate text-base font-light leading-relaxed">From sourcing credible material to building a coherent argument, we develop the research skills the IB demands across IA, EE, and beyond.</p>
+        </div>
+        <div class="reveal-right bg-ivory p-12 border-l-2 border-champagne">
+          <h3 class="font-serif text-2xl font-light text-charcoal mb-4">Academic Writing</h3>
+          <p class="text-slate text-base font-light leading-relaxed">Structured composition, citation standards, and the discipline of academic argument — practised consistently across every subject.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-24 bg-ivory">
+    <div class="max-w-4xl mx-auto px-6 lg:px-8 text-center reveal">
+      <h2 class="font-serif text-4xl font-light text-charcoal mb-6">Ready to start your IB journey?</h2>
+      <p class="text-slate text-base font-light leading-relaxed mb-10 max-w-2xl mx-auto">Let's talk about how our IB faculty can support your goals.</p>
+      <a href="contact.html" class="btn-primary inline-block bg-champagne text-white text-xs font-medium uppercase px-10 py-4 tracking-widest">Book a Consultation</a>
+    </div>
+  </section>
+
+  <div id="site-footer"></div>
+  <script src="assets/site.js"></script>
+</body>
+</html>

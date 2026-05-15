@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>School Consultants — Abbie Education</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/site.css" />
+  <script src="assets/tailwind-config.js"></script>
+</head>
+<body class="font-sans antialiased">
+
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-warm-white/95 backdrop-blur-md border-b border-parchment">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="flex items-center justify-between py-4">
+        <a href="index.html" class="flex items-center"><img src="assets/images/logoabbie.png" alt="Abbie Education" class="h-10 w-auto" /></a>
+        <div class="hidden lg:flex items-center gap-8">
+          <a href="index.html" class="text-xs font-medium text-slate uppercase tracking-widest hover:text-champagne transition-colors">Home</a>
+          <a href="about.html" class="text-xs font-medium text-slate uppercase tracking-widest hover:text-champagne transition-colors">About</a>
+          <a href="ib.html" class="text-xs font-medium text-slate uppercase tracking-widest hover:text-champagne transition-colors">IB</a>
+          <a href="cambridge.html" class="text-xs font-medium text-slate uppercase tracking-widest hover:text-champagne transition-colors">Cambridge</a>
+          <a href="career-counselling.html" class="text-xs font-medium text-slate uppercase tracking-widest hover:text-champagne transition-colors">Career</a>
+          <a href="school-consultants.html" class="text-xs font-medium text-champagne uppercase tracking-widest">Consulting</a>
+          <a href="pathways.html" class="text-xs font-medium text-slate uppercase tracking-widest hover:text-champagne transition-colors">Pathways</a>
+        </div>
+        <a href="contact.html" class="btn-primary bg-champagne text-white text-xs font-medium uppercase px-6 py-2.5 tracking-widest">Contact Us</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero-bg relative pt-44 pb-28 overflow-hidden">
+    <div class="absolute inset-0 grain opacity-25 mix-blend-overlay pointer-events-none"></div>
+    <div class="absolute inset-0 dot-grid pointer-events-none" style="mask-image:linear-gradient(to left, rgba(0,0,0,0.5) 0%, transparent 70%);-webkit-mask-image:linear-gradient(to left, rgba(0,0,0,0.5) 0%, transparent 70%);"></div>
+    <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="hero-tag flex items-center gap-3 mb-6">
+        <div class="h-px w-8 bg-champagne"></div>
+        <p class="text-champagne text-xs font-medium uppercase tracking-widest">School Consultancy &amp; Curriculum Advisory</p>
+      </div>
+      <h1 class="hero-h1 font-serif font-light text-white leading-[1.1] mb-6 max-w-3xl" style="font-size:clamp(2.5rem,5vw,4.5rem);">
+        Building <em class="italic" style="color:#D9C4A0;">future-ready schools</em>.
+      </h1>
+      <p class="hero-p text-base font-light leading-relaxed max-w-2xl" style="color:#9B9590;">
+        Specialised consultancy and academic systems advisory to help institutions design, implement, and strengthen internationally recognised academic programmes.
+      </p>
+    </div>
+  </section>
+
+  <!-- Service Categories -->
+  <section class="py-28 bg-warm-white">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="text-center mb-16 reveal">
+        <p class="text-champagne text-xs font-medium uppercase tracking-widest mb-4">Service Categories</p>
+        <h2 class="font-serif text-4xl lg:text-5xl font-light text-charcoal gold-line-center">How We Partner With Schools</h2>
+      </div>
+      <div class="grid lg:grid-cols-2 gap-8 mt-16">
+
+        <div class="reveal d1 bg-ivory p-10">
+          <p class="text-champagne text-xs uppercase tracking-widest mb-3">01 · Curriculum &amp; Authorisation</p>
+          <h3 class="font-serif text-2xl font-light text-charcoal mb-4">Board Authorisation Support</h3>
+          <p class="text-slate text-sm font-light leading-relaxed mb-6">Guiding schools through the full authorisation journey for international curricula.</p>
+          <div class="grid grid-cols-2 gap-4 text-sm text-slate">
+            <div>
+              <p class="text-xs text-champagne uppercase tracking-wider mb-2">IB</p>
+              <ul class="space-y-1 font-light">
+                <li>EYP, PYP</li>
+                <li>MYP, DP</li>
+                <li>CP</li>
+              </ul>
+            </div>
+            <div>
+              <p class="text-xs text-champagne uppercase tracking-wider mb-2">Cambridge</p>
+              <ul class="space-y-1 font-light">
+                <li>IGCSE</li>
+                <li>AS Level</li>
+                <li>A Level</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal d2 bg-ivory p-10">
+          <p class="text-champagne text-xs uppercase tracking-widest mb-3">02 · Academic Programmes</p>
+          <h3 class="font-serif text-2xl font-light text-charcoal mb-4">Programme Support</h3>
+          <p class="text-slate text-sm font-light leading-relaxed mb-6">End-to-end programme planning, mapping, and quality assurance.</p>
+          <ul class="space-y-2 text-sm text-slate font-light">
+            <li class="flex gap-2"><span class="text-champagne">—</span> Curriculum mapping &amp; alignment</li>
+            <li class="flex gap-2"><span class="text-champagne">—</span> Readiness audits</li>
+            <li class="flex gap-2"><span class="text-champagne">—</span> Documentation &amp; compliance</li>
+            <li class="flex gap-2"><span class="text-champagne">—</span> Accreditation readiness</li>
+          </ul>
+        </div>
+
+        <div class="reveal d3 bg-ivory p-10">
+          <p class="text-champagne text-xs uppercase tracking-widest mb-3">03 · Policy &amp; Governance</p>
+          <h3 class="font-serif text-2xl font-light text-charcoal mb-4">Systems Support</h3>
+          <p class="text-slate text-sm font-light leading-relaxed mb-6">Building the academic infrastructure that international curricula demand.</p>
+          <ul class="space-y-2 text-sm text-slate font-light">
+            <li class="flex gap-2"><span class="text-champagne">—</span> Assessment &amp; reporting structures</li>
+            <li class="flex gap-2"><span class="text-champagne">—</span> NEP alignment</li>
+            <li class="flex gap-2"><span class="text-champagne">—</span> Quality assurance systems</li>
+            <li class="flex gap-2"><span class="text-champagne">—</span> School policy development</li>
+            <li class="flex gap-2"><span class="text-champagne">—</span> Implementation frameworks</li>
+          </ul>
+        </div>
+
+        <div class="reveal d4 bg-ivory p-10">
+          <p class="text-champagne text-xs uppercase tracking-widest mb-3">04 · Faculty Development</p>
+          <h3 class="font-serif text-2xl font-light text-charcoal mb-4">Teacher Training &amp; Leadership</h3>
+          <p class="text-slate text-sm font-light leading-relaxed mb-6">Capability building for the people who deliver the curriculum every day.</p>
+          <ul class="space-y-2 text-sm text-slate font-light">
+            <li class="flex gap-2"><span class="text-champagne">—</span> Teacher mentoring programmes</li>
+            <li class="flex gap-2"><span class="text-champagne">—</span> Academic leadership coaching</li>
+            <li class="flex gap-2"><span class="text-champagne">—</span> Assessment literacy</li>
+            <li class="flex gap-2"><span class="text-champagne">—</span> Inquiry-based methodologies</li>
+            <li class="flex gap-2"><span class="text-champagne">—</span> IB pedagogy &amp; Cambridge instruction</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Partnership approach -->
+  <section class="py-28 bg-charcoal">
+    <div class="max-w-5xl mx-auto px-6 lg:px-8 text-center reveal">
+      <p class="text-champagne text-xs font-medium uppercase tracking-widest mb-4">Our Approach</p>
+      <h2 class="font-serif text-4xl lg:text-5xl font-light text-white gold-line-center mb-12">Long-term partnerships, not one-off engagements.</h2>
+      <p class="text-slate-light text-lg font-light leading-relaxed mb-6">We work with schools through long-term academic partnerships focused on institutional development and academic excellence.</p>
+      <p class="text-slate-light text-base font-light leading-relaxed">That means we're with you from authorisation paperwork to graduation results — and every staff training, policy review, and curriculum cycle in between.</p>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-24 bg-ivory">
+    <div class="max-w-4xl mx-auto px-6 lg:px-8 text-center reveal">
+      <h2 class="font-serif text-4xl font-light text-charcoal mb-6">Partner with us</h2>
+      <p class="text-slate text-base font-light leading-relaxed mb-10 max-w-2xl mx-auto">If you're a school leadership team exploring international curricula or strengthening existing programmes, let's talk.</p>
+      <a href="contact.html" class="btn-primary inline-block bg-champagne text-white text-xs font-medium uppercase px-10 py-4 tracking-widest">Request a Proposal</a>
+    </div>
+  </section>
+
+  <div id="site-footer"></div>
+  <script src="assets/site.js"></script>
+</body>
+</html>
